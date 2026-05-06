@@ -1,0 +1,30 @@
+<div class="min-h-screen bg-gray-100">
+  <nav class="bg-blue-600 text-white shadow-lg">
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between h-16">
+        <h1 class="text-2xl font-bold">{{ title }}</h1>
+        <div class="flex space-x-4">
+          <a routerLink="/estudiantes" 
+             routerLinkActive="bg-blue-700" 
+             class="px-4 py-2 rounded hover:bg-blue-700 transition">
+            Estudiantes
+          </a>
+          <a routerLink="/nuevo-estudiante" 
+             routerLinkActive="bg-blue-700" 
+             class="px-4 py-2 rounded hover:bg-blue-700 transition">
+            Nuevo Estudiante
+          </a>
+          <a routerLink="/asistencia" 
+             routerLinkActive="bg-blue-700" 
+             class="px-4 py-2 rounded hover:bg-blue-700 transition">
+            Asistencia
+          </a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container mx-auto px-4 py-8">
+    <router-outlet></router-outlet>
+  </main>
+</div>
